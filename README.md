@@ -14,15 +14,6 @@ Files:
 - stud_sort.c  : Sort records by name or percentage
 - Makefile     : Compile all source files
 
-Build:
-    make
-
-Run:
-    ./student
-
-Remove generated object files and executable:
-    make clean
-
 The data file student.dat is created in the current working directory
 when records are saved. Records are loaded automatically at startup.
 
